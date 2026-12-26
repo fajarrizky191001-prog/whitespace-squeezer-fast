@@ -1,3 +1,4 @@
+// One pass over the bytes: squeeze blank runs, trim lines, keep newlines.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const name = readdirSync("/input")[0];
